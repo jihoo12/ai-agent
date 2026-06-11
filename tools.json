@@ -1,0 +1,32 @@
+[
+  {
+    "type": "function",
+    "function": {
+      "name": "calculate_investment_growth",
+      "description": "Calculate compound interest growth over time.",
+      "parameters": {
+        "type": "object",
+        "properties": {
+          "principal": {"type": "number", "description": "The initial amount of money."},
+          "rate": {"type": "number", "description": "The annual interest rate (e.g., 0.05 for 5%)."},
+          "years": {"type": "integer", "description": "The number of years to invest."}
+        },
+        "required": ["principal", "rate", "years"]
+      }
+    }
+  },
+  {
+    "type": "function",
+    "function": {
+      "name": "mock_web_search",
+      "description": "Search the web for up-to-date real-time technology or financial information.",
+      "parameters": {
+        "type": "object",
+        "properties": {
+          "query": {"type": "string", "description": "The search engine query string."}
+        },
+        "required": ["query"]
+      }
+    }
+  }
+]
